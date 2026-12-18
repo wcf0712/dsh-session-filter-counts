@@ -4,6 +4,9 @@
 
 [简体中文](./README.md) | English
 
+[![GitHub release](https://img.shields.io/github/v/release/wcf0712/dsh-session-filter-counts?label=release)](https://github.com/wcf0712/dsh-session-filter-counts/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+
 > Unofficial plugin. It does not modify the DSH installation or replace the built-in plugin; it only shadows one sidebar slot.
 
 ## Result
@@ -17,6 +20,48 @@ Filter sessions
 
 The count is aligned to the right, in the same column as the selection checkmark, and uses tabular numerals so it does not jitter when the number changes.
 
+## Download and installation
+
+**This package is not published on npm yet.** Install it from the GitHub repository, a Release ZIP, or source.
+
+### Option 1: Install directly in DSH (recommended)
+
+1. In DSH Desktop, open the plugin manager (**Plugins → Add plugin**; labels may vary by UI language).
+2. Enter this repository address in the install field:
+
+   ```text
+   https://github.com/wcf0712/dsh-session-filter-counts
+   ```
+
+3. Complete the installation, then refresh or restart DSH Desktop.
+
+### Option 2: Download the release ZIP
+
+1. Open [Releases](https://github.com/wcf0712/dsh-session-filter-counts/releases/latest).
+2. Download the latest `dsh-session-filter-counts-<version>.zip` and extract it.
+3. In DSH Desktop's plugin manager, choose the extracted folder that contains `package.json`.
+4. Refresh or restart DSH Desktop.
+
+### Option 3: Install from source
+
+On the GitHub repository page, click **Code → Download ZIP**, or clone the repository:
+
+```bash
+git clone https://github.com/wcf0712/dsh-session-filter-counts.git
+```
+
+Then choose that folder in the DSH Desktop plugin manager (the folder should contain `package.json`).
+
+> The plugin is enabled by default after installation and needs no configuration.
+
+## Usage
+
+1. Open DSH Desktop and confirm the plugin is enabled in the plugin manager.
+2. Click the **View options** icon (the sliders icon) at the top of the left sidebar.
+3. Under **Filter sessions**, the three options now show their session counts on the right.
+4. Click an option to switch filters; the counts update live as sessions are created, archived, or unarchived.
+5. After installing or updating the plugin, refresh the window (Ctrl+R) or restart DSH Desktop before checking.
+
 ## What is counted
 
 - **Hide archived**: non-archived ordinary sessions.
@@ -25,24 +70,6 @@ The count is aligned to the right, in the same column as the selection checkmark
 - Subagent sessions are not counted. The current visible new-session placeholder counts as one row in the matching filter.
 - The count does not change with group folding, "Show N more sessions", or the search query; it always counts every session covered by the filter.
 - Counts update live when sessions are created, archived, or unarchived.
-
-## Install
-
-### From GitHub
-
-In DSH Desktop, open **Plugins → Add plugin** and add this repository:
-
-```text
-https://github.com/wcf0712/dsh-session-filter-counts
-```
-
-Alternatively, clone it and choose the local directory in **Add plugin**:
-
-```bash
-git clone https://github.com/wcf0712/dsh-session-filter-counts.git
-```
-
-Refresh or restart DSH Desktop after installing. The plugin is enabled by default and needs no configuration.
 
 ## Compatibility
 

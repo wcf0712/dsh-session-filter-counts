@@ -4,6 +4,9 @@
 
 [简体中文](./README.md) | [English](./README.en.md)
 
+[![GitHub release](https://img.shields.io/github/v/release/wcf0712/dsh-session-filter-counts?label=release)](https://github.com/wcf0712/dsh-session-filter-counts/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+
 > 非 DeepSeek 官方插件。它不修改 DSH 安装文件，也不替换内置插件；只向侧栏插槽注册一个遮挡组件。
 
 ## 效果
@@ -17,6 +20,48 @@
 
 数量显示在菜单项右侧，并与选中项的勾选图标保持对齐；数字使用等宽数字，数量变化时不容易左右跳动。
 
+## 下载与安装
+
+**目前尚未发布到 npm。** 可以通过 GitHub 仓库、Release 压缩包或源码安装。
+
+### 方式一：在 DSH 中直接安装（推荐）
+
+1. 打开 DSH Desktop 的插件管理（**Plugins → Add plugin**；中文界面可能显示为“插件管理 → 添加插件”）。
+2. 在安装输入框中填入本仓库地址：
+
+   ```text
+   https://github.com/wcf0712/dsh-session-filter-counts
+   ```
+
+3. 按提示完成安装，然后刷新或重启 DSH Desktop。
+
+### 方式二：下载 Release 压缩包
+
+1. 打开 [Releases](https://github.com/wcf0712/dsh-session-filter-counts/releases/latest)。
+2. 下载最新的 `dsh-session-filter-counts-<version>.zip` 并解压。
+3. 在 DSH Desktop 的插件管理中选择解压后包含 `package.json` 的目录。
+4. 刷新或重启 DSH Desktop。
+
+### 方式三：从源码安装
+
+在 GitHub 仓库页面点击 **Code → Download ZIP** 下载源码压缩包并解压，或者克隆仓库：
+
+```bash
+git clone https://github.com/wcf0712/dsh-session-filter-counts.git
+```
+
+然后在 DSH Desktop 的插件管理中选择该目录（目录中应包含 `package.json`）。
+
+> 安装后插件默认启用，无需配置。
+
+## 使用
+
+1. 打开 DSH Desktop，确认插件管理中本插件处于启用状态。
+2. 在左侧栏顶部点击“视图选项”图标（滑杆图标）。
+3. 在“筛选会话”下方即可看到三个选项及各自右侧的会话数量。
+4. 点击对应选项切换筛选；新增、归档、取消归档会话后数量会实时更新。
+5. 刚安装或更新插件后，请刷新窗口（Ctrl+R）或重启 DSH Desktop 再查看。
+
 ## 计数口径
 
 - **隐藏已归档**：未归档的普通会话数。
@@ -25,24 +70,6 @@
 - 不统计子智能体会话；当前可见的新会话占位行会算作对应筛选中的一行。
 - 不随分组折叠、“展开其余 N 个会话”或搜索词变化；始终计算该筛选覆盖的全部会话。
 - 会话新增、归档、取消归档后实时更新。
-
-## 安装
-
-### 从 GitHub 安装
-
-在 DSH Desktop 的插件管理（Plugins → Add plugin；中文界面为“插件管理 → 添加插件”）中添加本仓库：
-
-```text
-https://github.com/wcf0712/dsh-session-filter-counts
-```
-
-也可以先克隆仓库，再在插件管理中选择本地目录：
-
-```bash
-git clone https://github.com/wcf0712/dsh-session-filter-counts.git
-```
-
-安装后刷新或重启 DSH Desktop。插件默认启用，无需配置。
 
 ## 兼容性
 
