@@ -79,7 +79,7 @@ The script re-copies `lib/client.js` and `src/` from the built-in package and ap
 
 [MIT](./LICENSE).
 
-`lib/client.js` and `src/` contain modified code from `@deepseek-ai/dsh-client-ui-workspace` (DSH `0.2.2-rc.5`), Copyright (c) 2026 DeepSeek, also MIT licensed. The original license text is retained in [LICENSE](./LICENSE). Changes added by this project are released under the same MIT license.
+`lib/client.js` and `src/` contain modified code from `@deepseek-ai/dsh-client-ui-workspace` (DSH `0.2.2-rc.5`), Copyright (c) 2026 DeepSeek, also MIT licensed. The original license text is retained in [LICENSE](./LICENSE). Changes added by this project are released under the same MIT license, Copyright (c) 2026 wcf0712.
 
 ## Privacy
 

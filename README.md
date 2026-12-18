@@ -79,7 +79,7 @@ $env:ELECTRON_RUN_AS_NODE = '1'
 
 [MIT](./LICENSE)。
 
-本项目的 `lib/client.js` 和 `src/` 包含来自 `@deepseek-ai/dsh-client-ui-workspace`（DSH `0.2.2-rc.5`）的修改代码，原项目版权为 Copyright (c) 2026 DeepSeek，原项目同样使用 MIT 许可证；原始许可证文本保留在 [LICENSE](./LICENSE) 中。本项目新增的改动同样以 MIT 许可证发布。
+本项目的 `lib/client.js` 和 `src/` 包含来自 `@deepseek-ai/dsh-client-ui-workspace`（DSH `0.2.2-rc.5`）的修改代码，原项目版权为 Copyright (c) 2026 DeepSeek，原项目同样使用 MIT 许可证；原始许可证文本保留在 [LICENSE](./LICENSE) 中。本项目新增的改动以 MIT 许可证发布，Copyright (c) 2026 wcf0712。
 
 ## 隐私
 
