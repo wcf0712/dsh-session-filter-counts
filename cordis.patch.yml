@@ -1,0 +1,6 @@
+# dsh-session-filter-counts: keep the built-in workspace plugin enabled and
+# add a shadow occupant for the sidebar.workspaces slot (priority -100) that
+# reuses the built-in entry's store, injected callbacks, and locale.
+- insert:
+    - id: session-filter-counts
+      name: dsh-session-filter-counts

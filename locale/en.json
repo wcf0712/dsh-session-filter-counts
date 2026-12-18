@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session filter counts",
+    "description": "Shows the number of sessions beside each archived-filter option (hide archived, show all, archived only) in the sidebar's view options. This plugin keeps the built-in workspace plugin enabled and only shadows the sidebar workspace browser at a lower slot priority, reusing its store, injected callbacks, and locale. Disable the plugin to restore the original browser. Compatible with DSH 0.2.2-rc.5."
+  }
+}
